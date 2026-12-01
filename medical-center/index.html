@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ваш доктор — рекламный ролик</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            font-family: Arial, sans-serif;
+            background: #1D4073;
+            color: #ffffff;
+            display: flex;
+            flex-direction: column;
+        }
+
+        header {
+            padding: 30px 8%;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            border-bottom: 1px solid rgba(255,255,255,0.15);
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .logo span {
+            color: #c1d7fd;
+        }
+
+        main {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 55px 20px;
+            text-align: center;
+        }
+
+        .subtitle {
+            color: #c1d7fd;
+            font-size: 14px;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            margin-bottom: 18px;
+        }
+
+        h1 {
+            font-size: clamp(28px, 5vw, 46px);
+            margin-bottom: 18px;
+        }
+
+        .description {
+            color: #dce8f8;
+            font-size: 17px;
+            margin-bottom: 38px;
+            line-height: 1.6;
+        }
+
+        .video-container {
+            width: 100%;
+            max-width: 1000px;
+            background: #000000;
+            border-radius: 14px;
+            overflow: hidden;
+            box-shadow: 0 15px 45px rgba(0,0,0,0.3);
+        }
+
+        video {
+            width: 100%;
+            display: block;
+        }
+
+        .video-caption {
+            margin-top: 20px;
+            color: #c1d7fd;
+            font-size: 14px;
+        }
+
+        footer {
+            padding: 25px;
+            text-align: center;
+            color: #c1d7fd;
+            font-size: 13px;
+            border-top: 1px solid rgba(255,255,255,0.15);
+        }
+
+        @media (max-width: 600px) {
+            header {
+                padding: 22px;
+            }
+
+            .logo {
+                font-size: 23px;
+            }
+
+            main {
+                padding: 40px 15px;
+            }
+
+            .description {
+                font-size: 15px;
+            }
+
+            .video-container {
+                border-radius: 8px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">Ваш <span>доктор</span></div>
+    </header>
+
+    <main>
+
+        <div class="subtitle">Медицинский центр</div>
+
+        <h1>Ваше здоровье в надёжных руках</h1>
+
+        <p class="description">
+            Забота о здоровье начинается с правильного выбора.
+            Посмотрите наш небольшой видеоролик!
+        </p>
+
+        <div class="video-container">
+            <video controls preload="metadata">
+                <source src="video.mp4" type="video/mp4">
+                Ваш браузер не поддерживает воспроизведение видео.
+            </video>
+        </div>
+
+        <p class="video-caption">
+            Медицинский центр «Ваш доктор»
+        </p>
+
+    </main>
+
+    <footer>
+        © 2026 Медицинский центр «Ваш доктор»
+    </footer>
+
+</body>
+</html>
